@@ -30,18 +30,18 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 | 23–25/09/1999 | Tín hiệu cuối cùng được ghi nhận lúc 09:04:52 UTC ngày 23/09, sớm hơn dự kiến 49 giây. Các nỗ lực thu lại tín hiệu tiếp tục đến 25/09. | Đội vận hành nhiệm vụ | [NASA, tr. 13–14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13) |
 | 27–29/09/1999 | Ngày 27/09, đội điều hướng trao đổi với kỹ sư tàu để đối chiếu các sai lệch trong mô hình. Ngày 29/09, nhóm xác định được lỗi cụ thể. | Đội điều hướng vận hành và kỹ sư tàu | [NASA, tr. 14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=14) |
 
-**Thời gian phát hiện:** Chưa tính được từ lúc lỗi bắt đầu vì thiếu mốc bắt đầu. Từ lúc nhận thấy dấu hiệu bất thường (tháng 4) đến lúc xác định được lỗi (29/09) là khoảng 5–6 tháng.
+**Thời gian phát hiện:** Đội điều hướng nhận ra bất thường trong khoảng một tuần kể từ khi bắt đầu sử dụng tệp AMD đã sửa định dạng. Từ dấu hiệu đó vào tháng 4 đến lúc xác định lỗi ngày 29/09 là khoảng 5–6 tháng. Báo cáo chưa cho mốc tệp sai đầu tiên, nên chưa tính được độ trễ từ lúc lỗi bắt đầu.
 
 ## Phần A · Phiếu mổ xẻ
 
 | # | Câu hỏi | Trả lời | Bằng chứng (tệp, ngày, dòng) |
 |---|---|---|---|
-| 1 | Tóm tắt sự cố trong một câu | … | … |
-| 2 | Lỗi gì tồn tại? | … | … |
-| 3 | Ai đã thấy, khi nào? | … | … |
+| 1 | Tóm tắt sự cố trong một câu | Mars Climate Orbiter mất liên lạc trong quá trình vào quỹ đạo Sao Hỏa ngày 23/09/1999, sau khi sai số tích lũy khiến đường bay thấp hơn dự kiến. | [NASA, tr. 7](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=7), tóm tắt điều tra về đường bay và hệ quả. |
+| 2 | Lỗi gì tồn tại? | Phần mềm mặt đất SM_FORCES ghi giá trị xung lực vào tệp AMD theo lbf·s, trong khi đặc tả giao tiếp SIS yêu cầu N·s. Phần mềm điều hướng đọc giá trị như N·s, nên đánh giá hiệu ứng lên quỹ đạo thấp hơn khoảng 4,45 lần. | [NASA, tr. 16](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16), mục kết luận về dữ liệu đầu ra và cách phần mềm điều hướng sử dụng dữ liệu. |
+| 3 | Ai đã thấy, khi nào? | Đội điều hướng vận hành JPL nhận ra thông số AMD cho hiệu ứng lên quỹ đạo thấp bất thường trong vòng khoảng một tuần kể từ khi bắt đầu dùng tệp đã sửa định dạng vào tháng 4/1999. Lỗi đơn vị được xác định ngày 29/09/1999 sau khi đội điều hướng trao đổi với kỹ sư tàu. | [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) về dấu hiệu tháng 4 và [NASA, tr. 14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=14) về mốc xác định lỗi. |
 | 4 | Quyết định nào đã không được ra? | … | … |
 | 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | … | … |
-| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | … | … |
+| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | Kiểu 2 — Chính sách không ai thực thi. Chỉ số có thể đo trước khi vận hành là tỷ lệ trường dữ liệu xung lực có bài kiểm thử xuyên suốt từ bộ xuất AMD đến phần mềm điều hướng, xác nhận giá trị đúng theo SIS. Mức đề xuất là 100% trước khi đưa phiên bản vào sử dụng. | [NASA, tr. 25](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=25), mục kiểm thử và xác nhận, ghi nhận việc sử dụng SIS và kiểm thử giao diện chưa đầy đủ. |
 | 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | … | … |
 
 ## Phần B · Thẻ kiểm soát

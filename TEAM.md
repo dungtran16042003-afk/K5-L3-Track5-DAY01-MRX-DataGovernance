@@ -11,7 +11,7 @@
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
 | 1 | | | Trưởng nhóm, Người trình bày | Câu 4–5, Thẻ 1, đề xuất và tóm tắt, bản cam kết, trình bày, nộp bài |
-| 2 | | | Steward dữ liệu | Dòng thời gian, câu 1–3 và 6, Thẻ 2, bản đồ vai trò (bảng doanh thu), soát bằng chứng |
+| 2 | Lê Huy Anh | 2A202603786 | Steward dữ liệu | Dòng thời gian, câu 1–3 và 6, Thẻ 2, bản đồ vai trò (bảng doanh thu), soát bằng chứng |
 | 3 | | | Phụ trách quyền riêng tư, Phụ trách rủi ro AI | Câu 7, Thẻ 3, giả định "đáng làm không", bản đồ vai trò (bảng chuyến đi) |
 
 ## INDIVIDUAL
@@ -23,9 +23,9 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**
 
-### HoVaTen-MSSV (thành viên 2)
+### LeHuyAnh-2A202603786 (thành viên 2)
 
-- **Phần tôi đã đóng góp**
+- **Phần tôi đã đóng góp** — Dựng dòng thời gian và đối chiếu mốc, chuẩn bị câu 1–3 và 6 theo báo cáo NASA, lập cột phân công cho bảng doanh thu theo kênh.
 - **Điều tôi học được**
 
 ### HoVaTen-MSSV (thành viên 3)
