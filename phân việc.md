@@ -46,7 +46,7 @@ Làm theo thứ tự các chặng. Chặng sau dùng kết quả của chặng t
 | ☐ | Mã | Việc | Ai làm | Xong khi |
 |---|---|---|---|---|
 | ☐ | C0.1 | Xác nhận hạn nộp với Lab Coach (ca và cách nộp đã chốt) | TV1 | đã đánh dấu đầu trang |
-| ☐ | C0.2 | Cấp quyền ghi repo cho TV2, TV3 | TV1 | cả hai push được |
+| ☑ | C0.2 | Cấp quyền ghi repo cho TV2, TV3 | TV1 | cả hai push được |
 | ☑ | C0.3 | Tạo `capstone/MRX/` với 3 tệp mẫu trống | TV1 | đủ 3 tệp |
 | ☐ | C0.4 | Đọc [`README.md`](README.md), [`Rubric.md`](Rubric.md), [hồ sơ CaseCo](docs/handouts/01-ho-so-caseco.md), [handout 05](docs/handouts/05-lab-phieu-mo-xe.md) | Cả ba | nói được 7 tiêu chí chấm |
 | ☐ | C0.5 | Làm Vòng 1, 2, 3 (handout [02](docs/handouts/02-vong-1-ai-quyet-dinh.md), [03](docs/handouts/03-vong-2-mau-raci.md), [04](docs/handouts/04-vong-3-the-ca.md)) để khởi động | Cả ba | đã so đáp án với nhau |
@@ -58,7 +58,7 @@ Làm theo thứ tự các chặng. Chặng sau dùng kết quả của chặng t
 | ☐ | A1 | Đọc [hồ sơ ca](docs/ho-so-ca/) và báo cáo gốc, ghi lại chi tiết kèm số trang | TV2 (cả ba cùng đọc) | TV3 | Bằng chứng 15 |
 | ☐ | A2 | Dòng thời gian, ghi rõ thời gian phát hiện | TV2 | TV1 | Bằng chứng |
 | ☐ | A3 | Câu 1, 2, 3 | TV2 | TV1 | Bằng chứng |
-| ☐ | A4 | **Họp cả nhóm** chốt câu 4, sau đó TV1 viết | TV1 | TV2, TV3 | Quyết định bị thiếu 20 |
+| ☐ | A4 | TV1 tự chốt và viết câu 4 (không họp), push sớm và báo TV2, TV3 | TV1 | TV2, TV3 đọc trước khi viết thẻ | Quyết định bị thiếu 20 |
 | ☐ | A5 | Câu 5 (vai trò, chức danh, lý do) | TV1 | TV3 | Vai trò 15 |
 | ☐ | A6 | Câu 6 (kiểu hỏng, dấu hiệu đo được) | TV2 | TV1 | Kiểu hỏng 10 |
 | ☐ | A7 | Câu 7 (3 loại chi phí, khoảng và giả định) | TV3 | TV2 | Chi phí 10 |
