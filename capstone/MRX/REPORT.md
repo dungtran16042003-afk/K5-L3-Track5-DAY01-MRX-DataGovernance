@@ -21,12 +21,16 @@ Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy 
 
 Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Khoảng cách giữa "bắt đầu" và "phát hiện" là thời gian phát hiện; ghi rõ nó.
 
-| Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn (tệp, dòng) |
+Đối chiếu [diễn biến sự cố (NASA, tr. 13–14)](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13), [kết quả điều tra (tr. 16–18)](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16) và [trao đổi giữa các nhóm dự án (tr. 22)](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22). Ghi số trang cụ thể cho từng bằng chứng trích từ báo cáo.
+
+| Ngày | Sự kiện | Ai thấy hoặc làm | Nguồn |
 |---|---|---|---|
-| … | Lỗi bắt đầu | … | … |
-| … | … | … | … |
-| … | Được phát hiện | … | … |
-| … | Được xử lý | … | … |
+| Bốn tháng đầu hành trình (sau khi phóng ngày 11/12/1998) | Đội điều hướng chưa dùng được các tệp AMD để tính quỹ đạo do lỗi định dạng và thông tin về tư thế tàu. Báo cáo mô tả vấn đề trong giai đoạn này nhưng không nêu ngày xuất hiện tệp sai đầu tiên. | Đội điều hướng vận hành | [NASA, tr. 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13), [tr. 17–18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=17) |
+| Tháng 4/1999 | Sau khi các tệp đã sửa định dạng được đưa vào sử dụng, đội điều hướng nhận thấy dữ liệu bất thường trong vòng khoảng một tuần. | Đội điều hướng vận hành | [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) |
+| 23–25/09/1999 | Tín hiệu cuối cùng được ghi nhận lúc 09:04:52 UTC ngày 23/09, sớm hơn dự kiến 49 giây. Các nỗ lực thu lại tín hiệu tiếp tục đến 25/09. | Đội vận hành nhiệm vụ | [NASA, tr. 13–14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13) |
+| 27–29/09/1999 | Ngày 27/09, đội điều hướng trao đổi với kỹ sư tàu để đối chiếu các sai lệch trong mô hình. Ngày 29/09, nhóm xác định được lỗi cụ thể. | Đội điều hướng vận hành và kỹ sư tàu | [NASA, tr. 14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=14) |
+
+**Thời gian phát hiện:** Chưa tính được từ lúc lỗi bắt đầu vì thiếu mốc bắt đầu. Từ lúc nhận thấy dấu hiệu bất thường (tháng 4) đến lúc xác định được lỗi (29/09) là khoảng 5–6 tháng.
 
 ## Phần A · Phiếu mổ xẻ
 
