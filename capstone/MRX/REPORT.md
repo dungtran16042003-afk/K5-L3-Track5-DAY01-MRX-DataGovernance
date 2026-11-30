@@ -3,7 +3,7 @@
 Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** MRX
-- **Thành viên:** …
+- **Thành viên:** TV1 (Trưởng nhóm, Người trình bày): … · TV2 (Steward dữ liệu): … · TV3 (Phụ trách quyền riêng tư, Phụ trách rủi ro AI): …
 - **Ca được giao:** Mars Climate Orbiter (NASA, 1999) · [hồ sơ ca](../../docs/ho-so-ca/mars-climate-orbiter.md)
 
 > [!TIP]
@@ -50,13 +50,13 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | … |
+| Tên kiểm soát | Chặn tệp AMD sai đơn vị hoặc sai đặc tả SIS trước khi phần mềm điều hướng sử dụng |
+| Đặt ở đâu | Điểm hai hệ thống trao đổi số liệu: nơi tệp AMD chuyển từ phần mềm mặt đất SM_FORCES sang phần mềm điều hướng, trước khi dùng để tính quỹ đạo |
+| Ngưỡng hoặc điều kiện | Mỗi tệp AMD phải đạt cả ba điều kiện: (1) đúng 100% trường, định dạng và kiểu dữ liệu theo SIS, đơn vị xung lực khai báo là N·s; (2) mọi sự kiện AMD trong tệp đều có ΔV do tàu tự tính và truyền về để đối chiếu; (3) với từng sự kiện, ΔV tính từ tệp lệch không quá 5% so với ΔV từ tàu (mức 5% là giả định của nhóm). Không đạt một điều kiện thì cả tệp bị cách ly, phần mềm điều hướng không được nạp, cho đến khi tệp sửa lại chạy đạt hoặc người ký phê duyệt ngoại lệ bằng văn bản có ghi lý do. |
+| Người ký (một chức danh) | Kỹ sư Hệ thống Nhiệm vụ (Mission Systems Engineer) |
+| Tự động thế nào | Dịch vụ kiểm tra tự động tại cổng nhận tệp của hệ thống điều hướng chạy mỗi khi có tệp AMD gửi tới, trước khi phần mềm điều hướng nạp: kiểm lược đồ và đơn vị theo SIS, ghép từng sự kiện với ΔV tàu truyền về, tính độ lệch giữa hai giá trị. Đạt cả ba điều kiện thì tự gắn cờ AMD_VALID để cho nạp. Không đạt, kể cả thiếu dữ liệu đối chiếu, thì tự cách ly tệp, khóa nạp, mở phiếu ISA gắn mã tệp và giao phiếu trên hệ thống cho Kỹ sư Hệ thống Nhiệm vụ cùng bên tạo tệp; chỉ mở khóa khi tệp sửa lại chạy đạt hoặc có chữ ký điện tử phê duyệt ngoại lệ của Kỹ sư Hệ thống Nhiệm vụ. |
+| Bằng chứng để lại | (1) Log mỗi lần kiểm: mã và mã băm của tệp, phiên bản SIS, thời gian chạy, kết quả từng điều kiện, độ lệch ΔV từng sự kiện; (2) phiếu ISA cho mỗi tệp bị chặn: thời gian mở và đóng, nguyên nhân, chức danh người đóng; (3) bản phê duyệt ngoại lệ có chữ ký điện tử của Kỹ sư Hệ thống Nhiệm vụ, thời gian ký và lý do. |
+| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | Chi phí mỗi sứ mệnh = dựng 56.000 USD (400 giờ x 140 USD; khoảng 40.500–90.000) + chạy tự động 10 USD/lần x 285 lần = 2.850 USD (khoảng 1.425–17.100) + xử lý tệp bị chặn 10 tệp x 8 giờ x 140 USD = 11.200 USD (khoảng 5.400–24.000) = 70.050 USD (khoảng 47.325–131.100). Rủi ro kỳ vọng = 2% x 155.000.000 USD = 3.100.000 USD (khoảng 1.200.000–9.500.000). Kết luận: đáng làm, rủi ro gấp khoảng 44 lần chi phí; cận trên chi phí vẫn thấp hơn cận dưới rủi ro khoảng 9 lần. Giả định: thiệt hại 155 triệu USD (khoảng 120–190) và xác suất 2% mỗi sứ mệnh (khoảng 1–5%) theo bộ chung của nhóm; dựng 300–600 giờ kỹ sư, đơn giá 135–150 USD/giờ; 1–3 tệp AMD mỗi ngày trong 285 ngày hành trình, mỗi lần chạy 5–20 USD; 5–20 tệp bị chặn mỗi sứ mệnh, mỗi tệp xử lý 8 giờ; kiểm soát chặn được sự cố loại này. |
 
 ### Thẻ 2
 

@@ -20,7 +20,7 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 
 ### HoVaTen-MSSV (thành viên 1)
 
-- **Phần tôi đã đóng góp**
+- **Phần tôi đã đóng góp** — Trưởng nhóm: phân công việc, quản lý repo chung; phụ trách câu 4, câu 5 và Thẻ 1 trong `capstone/MRX/REPORT.md`.
 - **Điều tôi học được**
 
 ### LeHuyAnh-2A202603786 (thành viên 2)
