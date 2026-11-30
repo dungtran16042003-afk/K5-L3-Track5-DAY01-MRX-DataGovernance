@@ -7,13 +7,13 @@ Nhóm 3 người: **TV1** (trưởng nhóm), **TV2**, **TV3**. Tên và MSSV ghi
 - **Hạn nội bộ để soát lần cuối:** __:__
 - **Cách nộp:** cả nhóm dùng chung một repo của trưởng nhóm; khi nộp, mọi người nộp đúng repo đó.
 
-## Cập nhật 30/11, 19:17 · Đọc trước khi sửa bài
+## Cập nhật 30/11, 19:27 · Đọc trước khi sửa bài
 
 ### Tiến độ
 
 | Thành viên | Đã viết | Còn thiếu |
 |---|---|---|
-| TV1 | câu 4, 5 · Thẻ 1 · cam kết nhóm · `TEAM.md` · tên ở dòng "Thành viên" | đề xuất · tóm tắt · soát bài TV2, TV3 · trình bày · nộp |
+| TV1 | câu 4, 5 · Thẻ 1 · cam kết nhóm · `TEAM.md` · tên ở dòng "Thành viên" · tóm tắt · đề xuất | soát bài TV2, TV3 · rà đề xuất sau khi có Thẻ 2 · trình bày · nộp |
 | TV2 | dòng thời gian · câu 1, 2, 3, 6 · cột bảng doanh thu · dòng trong `TEAM.md` | **Thẻ 2** · ô "Điều tôi học được" · soát bằng chứng toàn bài · điền họ tên |
 | TV3 | câu 7 · Thẻ 3 · cột bảng chuyến đi · `TEAM.md` | soát Thẻ 1 và câu 5 · điền họ tên |
 
@@ -55,6 +55,7 @@ Một bằng chứng chỉ tính một lần. Cùng trang thì phải là **chi 
 | ☐ | Tự điền họ tên của mình thay dấu `…` trong `cam-ket-nhom.md` (hai bảng) và dòng "Thành viên" của `REPORT.md` | TV2, TV3 |
 | ☐ | Tự viết ô "Điều tôi học được" của mình trong `TEAM.md` | TV2 |
 | ☐ | Đọc và xác nhận 4 mục cam kết (mục tiêu, khi bất đồng, lịch tuần, nơi lưu) trong `cam-ket-nhom.md` | TV2, TV3 |
+| ☐ | Có Thẻ 2 thì so lại cả 3 thẻ trong đề xuất; đối chiếu việc "kiểm thử xuyên suốt" trong bảng việc | TV1 và TV2 |
 
 ## Mỗi người mở tệp nào
 
@@ -120,8 +121,8 @@ Chỉ bắt đầu khi đã chốt câu 4.
 | ☑ | B1 | Thẻ 1, gồm "Đáng làm không" | TV1 | TV3 | Thẻ 20, Đáng làm 10 |
 | ☐ | B2 | Thẻ 2, gồm "Đáng làm không" | TV2 | TV1 | Thẻ 20, Đáng làm 10 |
 | ☑ | B3 | Thẻ 3, gồm "Đáng làm không" | TV3 | TV2 | Thẻ 20, Đáng làm 10 |
-| ☐ | B4 | Đề xuất của nhóm và bảng việc cần làm | TV1 | cả ba | |
-| ☐ | B5 | Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu) | TV1 | TV2 | |
+| ☑ | B4 | Đề xuất của nhóm và bảng việc cần làm | TV1 | cả ba | |
+| ☑ | B5 | Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu) | TV1 | TV2 | |
 | ☐ | B6 | Soát toàn bài: kết luận nào chưa có bằng chứng, bằng chứng nào dùng hai lần | TV2 | TV1 | Bằng chứng 15 |
 | ☐ | B7 | Giấy A1, trình bày 2 phút | TV1 | TV2, TV3 | |
 

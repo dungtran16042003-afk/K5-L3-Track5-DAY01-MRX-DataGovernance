@@ -13,9 +13,9 @@ Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong h
 
 Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
 
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? Quản lý Vận hành Chuyến bay (Flight Operations Manager) lẽ ra phải quyết chính thức có thực hiện hiệu chỉnh quỹ đạo TCM-5 để nâng tàu lên độ cao an toàn hay giữ nguyên kế hoạch, khi sai lệch giữa các lời giải điều hướng vẫn chưa được giải thích trước thời điểm đi vào quỹ đạo Sao Hỏa (MOI), nhưng quyết định đó không được ra.
+- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. Thiệt hại trực tiếp nhóm ước đoán 120–190 triệu USD, và từ dấu hiệu bất thường tháng 4/1999 đến khi xác định lỗi ngày 29/09/1999 là khoảng 5–6 tháng.
+- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. Quản lý Dự án MPL (Project Manager) phê duyệt Thẻ 1, cổng chặn tệp AMD sai đơn vị hoặc sai đặc tả SIS trước khi phần mềm điều hướng sử dụng, trước ngày 17/11/1999.
 
 ## Dòng thời gian
 
@@ -86,8 +86,10 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-…
+Thẻ 1, vì có chi phí thấp hơn Thẻ 3 (khoảng 70.050 USD so với 146.445 USD mỗi sứ mệnh) và chặn ngay tại nguồn: tệp AMD sai đơn vị bị cách ly trước khi phần mềm điều hướng nạp; sai số đơn vị 4,45 lần làm ΔV lệch khoảng 77,5%, vượt xa ngưỡng 5%. Thẻ 1 không bắt được sai lệch quỹ đạo do nguyên nhân khác, nên Thẻ 3 vẫn cần làm lớp chặn phía sau.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| Triển khai Thẻ 1: cổng kiểm tra tệp AMD tại điểm nhận của phần mềm điều hướng | Kỹ sư Hệ thống Nhiệm vụ (Mission Systems Engineer) | 26/11/1999 | cao |
+| Triển khai Thẻ 3: ban hành tiêu chí Go/No-Go cho TCM-5 và bật cổng giám sát sai lệch quỹ đạo | Quản lý Vận hành Chuyến bay (Flight Operations Manager) | 26/11/1999 | cao |
+| Kiểm thử xuyên suốt 100% trường dữ liệu xung lực từ bộ xuất AMD đến phần mềm điều hướng theo SIS | Trưởng nhóm Phát triển Phần mềm Mặt đất (Ground Software Development Lead) | 19/11/1999 | vừa |
