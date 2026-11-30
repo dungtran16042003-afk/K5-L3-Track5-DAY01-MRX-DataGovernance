@@ -7,15 +7,15 @@ Nhóm 3 người: **TV1** (trưởng nhóm), **TV2**, **TV3**. Tên và MSSV ghi
 - **Hạn nội bộ để soát lần cuối:** __:__
 - **Cách nộp:** cả nhóm dùng chung một repo của trưởng nhóm; khi nộp, mọi người nộp đúng repo đó.
 
-## Cập nhật 30/11, 19:27 · Đọc trước khi sửa bài
+## Cập nhật 30/11, 21:02 · Đọc trước khi sửa bài
 
 ### Tiến độ
 
 | Thành viên | Đã viết | Còn thiếu |
 |---|---|---|
-| TV1 | câu 4, 5 · Thẻ 1 · cam kết nhóm · `TEAM.md` · tên ở dòng "Thành viên" · tóm tắt · đề xuất | soát bài TV2, TV3 · rà đề xuất sau khi có Thẻ 2 · trình bày · nộp |
-| TV2 | dòng thời gian · câu 1, 2, 3, 6 · cột bảng doanh thu · dòng trong `TEAM.md` | **Thẻ 2** · ô "Điều tôi học được" · soát bằng chứng toàn bài · điền họ tên |
-| TV3 | câu 7 · Thẻ 3 · cột bảng chuyến đi · `TEAM.md` | soát Thẻ 1 và câu 5 · điền họ tên |
+| TV1 | câu 4, 5 · Thẻ 1 · cam kết nhóm · `TEAM.md` · tên · tóm tắt · đề xuất | xem lại đề xuất TV2 vừa sửa · trình bày · nộp |
+| TV2 | dòng thời gian · câu 1, 2, 3, 6 · Thẻ 2 · cột bảng doanh thu · `TEAM.md` · tên · cập nhật đề xuất | xem góp ý soát bài bên dưới |
+| TV3 | câu 7 · Thẻ 3 · cột bảng chuyến đi · `TEAM.md` | **điền họ tên** (`REPORT.md`, `cam-ket-nhom.md`) · soát Thẻ 1, câu 5 · xem góp ý soát bài |
 
 ### Giữ cho khớp, không đá nhau
 
@@ -23,7 +23,7 @@ Nhóm 3 người: **TV1** (trưởng nhóm), **TV2**, **TV3**. Tên và MSSV ghi
 |---|---|
 | Câu 5 | Owner: Flight Operations Manager |
 | Thẻ 1 (TV1) | Điểm hai hệ thống trao đổi số liệu (tệp AMD sang phần mềm điều hướng). Người ký: Mission Systems Engineer |
-| Thẻ 2 (TV2) | **Phải chặn ở điểm khác Thẻ 1 và Thẻ 3**, tự viết, không chép nội dung thẻ khác |
+| Thẻ 2 (TV2) | Tạo dữ liệu: nghiệm thu bản dựng SM_FORCES. Người ký: Ground Software Development Lead |
 | Thẻ 3 (TV3) | Dùng dữ liệu (giám sát mô hình điều hướng, TCM-5). Người ký: Flight Operations Manager |
 | Giả định chung cho "Đáng làm không" | Thiệt hại 155 triệu USD (120–190) · xác suất 2% mỗi sứ mệnh (1–5%) |
 
@@ -36,12 +36,13 @@ Một bằng chứng chỉ tính một lần. Cùng trang thì phải là **chi 
 | Dòng thời gian | TV2 | 13, 14, 17, 18 |
 | Câu 1 | TV2 | 7 |
 | Câu 2 | TV2 | 16 |
-| Câu 3 | TV2 | 14, 18 |
+| Câu 3 | TV2 | 13, 22 |
 | Câu 4 | TV1 | 13, 19 |
 | Câu 5 | TV1 | 27, 33 |
 | Câu 6 | TV2 | 25 |
 | Câu 7 | TV3 | 6, 9–11, 15, 24, 30, 35, 37, 39, 45–47 |
 | Thẻ 1 | TV1 | chưa trích trang |
+| Thẻ 2 | TV2 | 17 |
 | Thẻ 3 | TV3 | 26, 27, 33 |
 
 ### Chỗ cần xử lý
@@ -49,13 +50,28 @@ Một bằng chứng chỉ tính một lần. Cùng trang thì phải là **chi 
 | ☐ | Việc | Ai |
 |---|---|---|
 | ☐ | Câu 5 và Thẻ 3 cùng trích tr. 27, 33 về một chức danh: chốt bên nào đổi | TV1 và TV3 |
-| ☐ | Câu 6 đã nói về kiểm thử đường truyền AMD theo SIS: Thẻ 2 tránh trùng Thẻ 1 | TV2 |
+| ☑ | Câu 6 đã nói về kiểm thử đường truyền AMD theo SIS: Thẻ 2 tránh trùng Thẻ 1 | TV2 |
 | ☐ | Đơn giá giờ công: câu 7 ghi 125–150 USD, Thẻ 1 và 3 ghi 135–150 USD: thống nhất hoặc nêu lý do | TV3 |
-| ☐ | Thẻ 1: ghi việc tàu truyền ΔV về là giả định; làm rõ 285 lần chạy ứng với 1 tệp mỗi ngày | TV1 |
-| ☐ | Tự điền họ tên của mình thay dấu `…` trong `cam-ket-nhom.md` (hai bảng) và dòng "Thành viên" của `REPORT.md` | TV2, TV3 |
-| ☐ | Tự viết ô "Điều tôi học được" của mình trong `TEAM.md` | TV2 |
+| ☐ | Thẻ 1: trích được tr. 22 cho việc tàu tự tính và truyền ΔV về; làm rõ 285 lần chạy ứng với 1 tệp mỗi ngày | TV1 |
+| ☐ | Tự điền họ tên của mình thay dấu `…` trong `cam-ket-nhom.md` (hai bảng) và dòng "Thành viên" của `REPORT.md` | TV3 |
+| ☑ | Tự viết ô "Điều tôi học được" của mình trong `TEAM.md` | TV2 |
 | ☐ | Đọc và xác nhận 4 mục cam kết (mục tiêu, khi bất đồng, lịch tuần, nơi lưu) trong `cam-ket-nhom.md` | TV2, TV3 |
-| ☐ | Có Thẻ 2 thì so lại cả 3 thẻ trong đề xuất; đối chiếu việc "kiểm thử xuyên suốt" trong bảng việc | TV1 và TV2 |
+| ☑ | Có Thẻ 2 thì so lại cả 3 thẻ trong đề xuất; đối chiếu việc "kiểm thử xuyên suốt" trong bảng việc | TV1 và TV2 |
+| ☐ | Câu 3 và câu 4 cùng trích tr. 13, cùng đoạn xuân–hè 1999: kiểm tra hai bên dùng chi tiết khác nhau | TV1 và TV2 |
+
+### Góp ý soát bài (19:30) · chủ phần tự quyết có sửa không
+
+| ☐ | Chỗ | Điểm cần xem | Ai |
+|---|---|---|---|
+| ☐ | Dòng thời gian, câu dẫn "Đối chiếu … Ghi số trang cụ thể…" | Đọc như ghi chú nội bộ còn sót trong báo cáo | TV2 |
+| ☐ | Dòng thời gian, hàng "Bốn tháng đầu" | Tr. 13 không nói về lỗi định dạng tệp; tr. 17–18 mới đỡ được hàng này | TV2 |
+| ☐ | Dòng thời gian, cột "Ai thấy hoặc làm" | Mẫu yêu cầu chức danh, đang ghi tên đội | TV2 |
+| ☐ | Dòng thời gian, hàng cuối | Mẫu có mốc "Được xử lý", bảng đang dừng ở lúc xác định lỗi | TV2 |
+| ☐ | Bản đồ vai trò, đối tác bảo hiểm | Đ.15 k.2b còn vế "trừ trường hợp pháp luật có quy định khác", câu "chỉ được cung cấp khi" đang bỏ vế này | TV3 |
+| ☐ | Bản đồ vai trò, Custodian bảng chuyến đi | Một ô ghi hai chức danh: chuẩn bị giải thích | TV3 |
+| ☐ | Bản đồ vai trò, "Dữ liệu này của ai?" cột doanh thu | Ghi "CaseCo quản lý", hàng thuật ngữ ghi CaseCo là chủ sở hữu: dùng từ cho khớp | TV2 |
+
+Đã đối chiếu với PDF và khớp: câu 1 (tr. 7), câu 2 (tr. 16), câu 3 (tr. 14, 18), câu 6 (tr. 25), thời gian phát hiện. Bản đồ vai trò đạt cả 5 mục tự kiểm.
 
 ## Mỗi người mở tệp nào
 
@@ -119,7 +135,7 @@ Chỉ bắt đầu khi đã chốt câu 4.
 |---|---|---|---|---|---|
 | ☐ | B0 | Thống nhất 3 thẻ chặn ở 3 điểm khác nhau, dùng chung một bộ giả định chi phí và rủi ro | TV3 | cả ba | Đáng làm không 10 |
 | ☑ | B1 | Thẻ 1, gồm "Đáng làm không" | TV1 | TV3 | Thẻ 20, Đáng làm 10 |
-| ☐ | B2 | Thẻ 2, gồm "Đáng làm không" | TV2 | TV1 | Thẻ 20, Đáng làm 10 |
+| ☑ | B2 | Thẻ 2, gồm "Đáng làm không" | TV2 | TV1 | Thẻ 20, Đáng làm 10 |
 | ☑ | B3 | Thẻ 3, gồm "Đáng làm không" | TV3 | TV2 | Thẻ 20, Đáng làm 10 |
 | ☑ | B4 | Đề xuất của nhóm và bảng việc cần làm | TV1 | cả ba | |
 | ☑ | B5 | Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu) | TV1 | TV2 | |
@@ -140,7 +156,7 @@ Chỉ bắt đầu khi đã chốt câu 4.
 | ☐ | Mã | Việc | Ai làm |
 |---|---|---|---|
 | ☑ | N1 | Điền Lớp, họ tên, MSSV trong `TEAM.md`; đổi vai và phần việc nếu nhóm phân khác | mỗi người tự điền dòng của mình |
-| ☐ | N2 | Mục `INDIVIDUAL`: phần đã đóng góp và điều đã học | mỗi người tự viết |
+| ☑ | N2 | Mục `INDIVIDUAL`: phần đã đóng góp và điều đã học | mỗi người tự viết |
 | ☐ | N3 | Chạy `python -c "import labkit as L; L.check_submission('capstone/MRX')"` tới khi báo "Sẵn sàng nộp" | TV1 |
 | ☐ | N4 | Commit, push, mở repo trên GitHub kiểm tra lại | TV1 |
 | ☐ | N5 | Nộp link repo chung của trưởng nhóm | mỗi người |
