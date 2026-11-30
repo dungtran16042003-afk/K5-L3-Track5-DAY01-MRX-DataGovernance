@@ -7,15 +7,15 @@ Nhóm 3 người: **TV1** (trưởng nhóm), **TV2**, **TV3**. Tên và MSSV ghi
 - **Hạn nội bộ để soát lần cuối:** __:__
 - **Cách nộp:** cả nhóm dùng chung một repo của trưởng nhóm; khi nộp, mọi người nộp đúng repo đó.
 
-## Cập nhật 30/11, 19:00 · Đọc trước khi sửa bài
+## Cập nhật 30/11, 19:17 · Đọc trước khi sửa bài
 
 ### Tiến độ
 
 | Thành viên | Đã viết | Còn thiếu |
 |---|---|---|
-| TV1 | câu 4, 5 · Thẻ 1 | đề xuất · tóm tắt · cam kết nhóm · soát bài TV2, TV3 · dòng "Thành viên" · `TEAM.md` |
-| TV2 | dòng thời gian · câu 1, 2, 3, 6 · cột bảng doanh thu | **Thẻ 2** · ô "Điều tôi học được" · soát bằng chứng toàn bài |
-| TV3 | câu 7 · Thẻ 3 · cột bảng chuyến đi | soát Thẻ 1 và câu 5 |
+| TV1 | câu 4, 5 · Thẻ 1 · cam kết nhóm · `TEAM.md` · tên ở dòng "Thành viên" | đề xuất · tóm tắt · soát bài TV2, TV3 · trình bày · nộp |
+| TV2 | dòng thời gian · câu 1, 2, 3, 6 · cột bảng doanh thu · dòng trong `TEAM.md` | **Thẻ 2** · ô "Điều tôi học được" · soát bằng chứng toàn bài · điền họ tên |
+| TV3 | câu 7 · Thẻ 3 · cột bảng chuyến đi · `TEAM.md` | soát Thẻ 1 và câu 5 · điền họ tên |
 
 ### Giữ cho khớp, không đá nhau
 
@@ -52,9 +52,9 @@ Một bằng chứng chỉ tính một lần. Cùng trang thì phải là **chi 
 | ☐ | Câu 6 đã nói về kiểm thử đường truyền AMD theo SIS: Thẻ 2 tránh trùng Thẻ 1 | TV2 |
 | ☐ | Đơn giá giờ công: câu 7 ghi 125–150 USD, Thẻ 1 và 3 ghi 135–150 USD: thống nhất hoặc nêu lý do | TV3 |
 | ☐ | Thẻ 1: ghi việc tàu truyền ΔV về là giả định; làm rõ 285 lần chạy ứng với 1 tệp mỗi ngày | TV1 |
-| ☐ | Tự điền họ tên của mình thay dấu `…` trong `cam-ket-nhom.md` (hai bảng) và dòng "Thành viên" của `REPORT.md` | mỗi người |
-| ☐ | Tự viết ô "Điều tôi học được" của mình trong `TEAM.md` | TV1, TV2 |
-| ☐ | Chốt 4 mục còn lại của bản cam kết (mục tiêu, khi bất đồng, lịch tuần, nơi lưu), gửi TV1 ghi | cả nhóm |
+| ☐ | Tự điền họ tên của mình thay dấu `…` trong `cam-ket-nhom.md` (hai bảng) và dòng "Thành viên" của `REPORT.md` | TV2, TV3 |
+| ☐ | Tự viết ô "Điều tôi học được" của mình trong `TEAM.md` | TV2 |
+| ☐ | Đọc và xác nhận 4 mục cam kết (mục tiêu, khi bất đồng, lịch tuần, nơi lưu) trong `cam-ket-nhom.md` | TV2, TV3 |
 
 ## Mỗi người mở tệp nào
 
@@ -129,7 +129,7 @@ Chỉ bắt đầu khi đã chốt câu 4.
 
 | ☐ | Mã | Việc | Chủ trì | Soát |
 |---|---|---|---|---|
-| ☐ | K1 | `cam-ket-nhom.md` theo bước 2 [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md): cả nhóm quyết, TV1 ghi | TV1 | TV2, TV3 |
+| ☑ | K1 | `cam-ket-nhom.md` theo bước 2 [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md): cả nhóm quyết, TV1 ghi | TV1 | TV2, TV3 |
 | ☑ | K2 | `ban-do-vai-tro.md`: cột **bảng doanh thu theo kênh** | TV2 | TV3 |
 | ☑ | K3 | `ban-do-vai-tro.md`: cột **bảng dữ liệu chuyến đi**, đối chiếu [Luật 60/2024](docs/handouts/08-trich-luat-du-lieu-60-2024.md) và [Luật 91/2025](docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md) | TV3 | TV2 |
 | ☑ | K4 | Dòng "câu nào chưa trả lời được" và 5 mục tự kiểm cuối handout 06 | TV3 | TV1 |
@@ -138,7 +138,7 @@ Chỉ bắt đầu khi đã chốt câu 4.
 
 | ☐ | Mã | Việc | Ai làm |
 |---|---|---|---|
-| ☐ | N1 | Điền Lớp, họ tên, MSSV trong `TEAM.md`; đổi vai và phần việc nếu nhóm phân khác | mỗi người tự điền dòng của mình |
+| ☑ | N1 | Điền Lớp, họ tên, MSSV trong `TEAM.md`; đổi vai và phần việc nếu nhóm phân khác | mỗi người tự điền dòng của mình |
 | ☐ | N2 | Mục `INDIVIDUAL`: phần đã đóng góp và điều đã học | mỗi người tự viết |
 | ☐ | N3 | Chạy `python -c "import labkit as L; L.check_submission('capstone/MRX')"` tới khi báo "Sẵn sàng nộp" | TV1 |
 | ☐ | N4 | Commit, push, mở repo trên GitHub kiểm tra lại | TV1 |

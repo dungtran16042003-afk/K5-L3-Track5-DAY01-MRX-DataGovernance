@@ -3,7 +3,7 @@
 Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** MRX
-- **Thành viên:** TV1 (Trưởng nhóm, Người trình bày): … · TV2 (Steward dữ liệu): … · TV3 (Phụ trách quyền riêng tư, Phụ trách rủi ro AI): …
+- **Thành viên:** TV1 (Trưởng nhóm, Người trình bày): Nguyễn Tấn Dũng · TV2 (Steward dữ liệu): … · TV3 (Phụ trách quyền riêng tư, Phụ trách rủi ro AI): …
 - **Ca được giao:** Mars Climate Orbiter (NASA, 1999) · [hồ sơ ca](../../docs/ho-so-ca/mars-climate-orbiter.md)
 
 > [!TIP]
