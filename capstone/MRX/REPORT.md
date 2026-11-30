@@ -3,7 +3,7 @@
 Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** MRX
-- **Thành viên:** TV1 (Trưởng nhóm, Người trình bày): Nguyễn Tấn Dũng · TV2 (Steward dữ liệu): … · TV3 (Phụ trách quyền riêng tư, Phụ trách rủi ro AI): …
+- **Thành viên:** TV1 (Trưởng nhóm, Người trình bày): Nguyễn Tấn Dũng · TV2 (Steward dữ liệu): Lê Huy Anh · TV3 (Phụ trách quyền riêng tư, Phụ trách rủi ro AI): …
 - **Ca được giao:** Mars Climate Orbiter (NASA, 1999) · [hồ sơ ca](../../docs/ho-so-ca/mars-climate-orbiter.md)
 
 > [!TIP]
@@ -38,7 +38,7 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 |---|---|---|---|
 | 1 | Tóm tắt sự cố trong một câu | Mars Climate Orbiter mất liên lạc trong quá trình vào quỹ đạo Sao Hỏa ngày 23/09/1999, sau khi sai số tích lũy khiến đường bay thấp hơn dự kiến. | [NASA, tr. 7](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=7), tóm tắt điều tra về đường bay và hệ quả. |
 | 2 | Lỗi gì tồn tại? | Phần mềm mặt đất SM_FORCES ghi giá trị xung lực vào tệp AMD theo lbf·s, trong khi đặc tả giao tiếp SIS yêu cầu N·s. Phần mềm điều hướng đọc giá trị như N·s, nên đánh giá hiệu ứng lên quỹ đạo thấp hơn khoảng 4,45 lần. | [NASA, tr. 16](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16), mục kết luận về dữ liệu đầu ra và cách phần mềm điều hướng sử dụng dữ liệu. |
-| 3 | Ai đã thấy, khi nào? | Đội điều hướng vận hành JPL nhận ra thông số AMD cho hiệu ứng lên quỹ đạo thấp bất thường trong vòng khoảng một tuần kể từ khi bắt đầu dùng tệp đã sửa định dạng vào tháng 4/1999. Lỗi đơn vị được xác định ngày 29/09/1999 sau khi đội điều hướng trao đổi với kỹ sư tàu. | [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) về dấu hiệu tháng 4 và [NASA, tr. 14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=14) về mốc xác định lỗi. |
+| 3 | Ai đã thấy, khi nào? | Đội điều hướng vận hành JPL nhận thấy số liệu AMD bất thường từ tháng 4/1999 (mốc xem dòng thời gian). Trong giai đoạn xuân–hè 1999, đội còn ghi nhận phần dư giữa tín hiệu Doppler dự kiến và quan sát quanh các lần AMD, nhưng dấu hiệu chỉ được báo không chính thức. Khi dữ liệu mâu thuẫn, đội trao đổi qua email thay vì đưa vào quy trình xử lý bất thường ISA. | [NASA, tr. 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13), chi tiết phần dư Doppler và cách báo; [NASA, tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22), chi tiết về email và ISA. |
 | 4 | Quyết định nào đã không được ra? | Quản lý Vận hành Chuyến bay (Flight Operations Manager) lẽ ra phải quyết chính thức có thực hiện hiệu chỉnh quỹ đạo TCM-5 để nâng tàu lên độ cao an toàn hay giữ nguyên kế hoạch, khi sai lệch giữa các lời giải điều hướng vẫn chưa được giải thích trước thời điểm đi vào quỹ đạo Sao Hỏa (MOI), nhưng quyết định đó không được ra. | [NASA, tr. 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13): suốt xuân và hè 1999 đã có lo ngại ở cấp tác nghiệp về sai lệch giữa các lời giải điều hướng và sai lệch này không được giải quyết; sau TCM-4 (15/09/1999), trong tuần trước MOI (23/09/1999), độ cao cận điểm dự báo tụt từ mục tiêu 226 km xuống 150–170 km. [NASA, tr. 19](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=19): đề nghị thực hiện TCM-5 được bàn miệng ngay trước MOI nhưng không bao giờ được thực hiện; phân tích, thử nghiệm và quy trình để cam kết thực hiện TCM-5 khi có vấn đề an toàn chưa được hoàn thành, cũng chưa được thử làm. |
 | 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | Owner: Quản lý Vận hành Chuyến bay (Flight Operations Manager), vì lựa chọn giữa thực hiện TCM-5 và giữ nguyên kế hoạch là đánh đổi giữa an toàn của tàu và tiến độ nhiệm vụ, nên phải do người chịu trách nhiệm giải trình về kết quả chốt; bộ phận kỹ thuật tính quỹ đạo và vận hành phần mềm (custodian) cung cấp số liệu, nêu cảnh báo và thực thi lệnh hiệu chỉnh, nhưng có quyền thao tác trên hệ thống không đồng nghĩa với chịu trách nhiệm cho lựa chọn đó. | [NASA, tr. 27](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=27): về TCM-5, Ban điều tra nêu rằng việc Flight Operations Manager của MCO hỏi ý kiến cả đội nên xác lập cam kết rõ ràng của từng trưởng phân hệ rằng họ đã xem dữ liệu phù hợp và tin tàu ở đúng cấu hình cho sự kiện. [NASA, tr. 33](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=33): khi xem xét đội MPL sau khi mất MCO, Ban điều tra thấy vai trò chưa rõ; một câu trả lời cho câu hỏi ai là quản lý nhiệm vụ là Flight Operations Manager đang hành xử như quản lý nhiệm vụ nhưng không được chỉ định chính thức. Nhóm suy luận: người đứng ra lấy cam kết của cả đội trước khi thực hiện TCM-5 là người phù hợp để chịu trách nhiệm giải trình cho lựa chọn đó (Owner); báo cáo không nói thẳng người này giữ quyền quyết định hay chịu trách nhiệm giải trình về TCM-5. |
 | 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | Kiểu 2 — Chính sách không ai thực thi. Chỉ số có thể đo trước khi vận hành là tỷ lệ trường dữ liệu xung lực có bài kiểm thử xuyên suốt từ bộ xuất AMD đến phần mềm điều hướng, xác nhận giá trị đúng theo SIS. Mức đề xuất là 100% trước khi đưa phiên bản vào sử dụng. | [NASA, tr. 25](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=25), mục kiểm thử và xác nhận, ghi nhận việc sử dụng SIS và kiểm thử giao diện chưa đầy đủ. |
@@ -62,13 +62,13 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | Chặn phát hành SM_FORCES khi phép chuẩn hóa xung lực sai |
+| Đặt ở đâu | Bước tạo dữ liệu, khi nghiệm thu bản dựng hoặc cấu hình của SM_FORCES, trước khi phiên bản được phép tạo tệp AMD vận hành. Dùng mẫu đầu vào dựa trên thông số lực đẩy của nhà sản xuất và bảng giá trị chuẩn độc lập. Báo cáo mô tả nguồn thông số tại [NASA, tr. 17](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=17). |
+| Ngưỡng hoặc điều kiện | 100% ca bắt buộc phải đạt. Chạy ít nhất một ca xung lực khác 0 cho mỗi cấu hình động cơ trong gói phát hành, gồm cặp đầu vào tương đương theo lbf·s và N·s. Đầu ra phải ghi N·s và có sai số tương đối không quá **1%** so với giá trị chuẩn độc lập (ngưỡng đề xuất). Ví dụ, ca 10 lbf·s phải cho khoảng 44,48 N·s. Thiếu ca, sai đơn vị hoặc vượt ngưỡng thì khóa phát hành. |
+| Người ký (một chức danh) | Trưởng nhóm Phát triển Phần mềm Mặt đất (Ground Software Development Lead) ký duyệt đúng bản dựng và cấu hình đã qua kiểm thử. |
+| Tự động thế nào | Mỗi bản dựng ứng viên hoặc cấu hình thay đổi kích hoạt bộ kiểm thử với chính mã và cấu hình dự kiến đưa vào vận hành. Bộ kiểm thử so đầu ra do SM_FORCES sinh với giá trị chuẩn lưu riêng, không dùng hàm chuyển đổi của SM_FORCES để tính giá trị kỳ vọng. Hệ thống chỉ cho triển khai khi mọi ca đạt và chữ ký khớp mã băm của gói. Bản sửa phải chạy lại đầy đủ. |
+| Bằng chứng để lại | Báo cáo kiểm thử ghi phiên bản SIS, mã băm bản dựng và cấu hình, mã ca, đầu vào và đơn vị, kết quả kỳ vọng và thực tế, độ lệch cùng trạng thái đạt/trượt. Nhật ký phát hành ghi người ký, thời điểm và quyết định triển khai hoặc chặn. |
+| Đáng làm không | Ước tính **91.340 USD/sứ mệnh**. Dựng bộ kiểm thử 600 giờ × 140 USD = 84.000 USD, chạy 30 lần × 30 USD = 900 USD, duyệt 30 lần × 1 giờ × 140 USD = 4.200 USD và xử lý 2 lần trượt × 8 giờ × 140 USD = 2.240 USD. Khoảng **64.930–124.900 USD**, giả định 450–750 giờ dựng, 20–40 lượt chạy với 20–40 USD/lượt, một giờ duyệt/lượt, 1–4 lần trượt và đơn giá 135–150 USD/giờ. Rủi ro cơ sở theo giả định chung là **2% × 155 triệu USD = 3,1 triệu USD/sứ mệnh** (khoảng 1,2–9,5 triệu USD). Ở mức trung tâm, hòa vốn nếu ngăn được khoảng **3%** tổn thất kỳ vọng của nhóm sự cố này. Đáng làm theo giả định lỗi chuyển đổi nằm trong mã hoặc cấu hình và xuất hiện khi chạy bộ mẫu. Thẻ 1 vẫn kiểm tệp thật phát sinh khi vận hành. |
 
 ### Thẻ 3
 
@@ -86,10 +86,10 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-Thẻ 1, vì có chi phí thấp hơn Thẻ 3 (khoảng 70.050 USD so với 146.445 USD mỗi sứ mệnh) và chặn ngay tại nguồn: tệp AMD sai đơn vị bị cách ly trước khi phần mềm điều hướng nạp; sai số đơn vị 4,45 lần làm ΔV lệch khoảng 77,5%, vượt xa ngưỡng 5%. Thẻ 1 không bắt được sai lệch quỹ đạo do nguyên nhân khác, nên Thẻ 3 vẫn cần làm lớp chặn phía sau.
+Theo ước tính trung tâm, Thẻ 1 có chi phí thấp nhất (70.050 USD mỗi sứ mệnh, so với 91.340 USD cho Thẻ 2 và 146.445 USD cho Thẻ 3). Thẻ 1 cách ly tệp AMD trước khi hệ thống điều hướng nạp. Nếu xung lực bị đánh giá thấp 4,45 lần thì độ lệch tương đối khoảng 77,5%, vượt ngưỡng 5%. Thẻ 2 chặn bản dựng SM_FORCES sai phép chuyển đổi trước khi tạo tệp vận hành. Thẻ 3 theo dõi sai lệch quỹ đạo khi dùng dữ liệu và đưa bất thường vào quy trình ra quyết định.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
 | Triển khai Thẻ 1: cổng kiểm tra tệp AMD tại điểm nhận của phần mềm điều hướng | Kỹ sư Hệ thống Nhiệm vụ (Mission Systems Engineer) | 26/11/1999 | cao |
 | Triển khai Thẻ 3: ban hành tiêu chí Go/No-Go cho TCM-5 và bật cổng giám sát sai lệch quỹ đạo | Quản lý Vận hành Chuyến bay (Flight Operations Manager) | 26/11/1999 | cao |
-| Kiểm thử xuyên suốt 100% trường dữ liệu xung lực từ bộ xuất AMD đến phần mềm điều hướng theo SIS | Trưởng nhóm Phát triển Phần mềm Mặt đất (Ground Software Development Lead) | 19/11/1999 | vừa |
+| Triển khai Thẻ 2: khóa phát hành SM_FORCES nếu kiểm thử nghiệm thu phép chuyển đổi chưa đạt, đồng thời giữ kiểm thử xuyên suốt từ bộ xuất AMD đến phần mềm điều hướng theo SIS | Trưởng nhóm Phát triển Phần mềm Mặt đất (Ground Software Development Lead) | 19/11/1999 | vừa |

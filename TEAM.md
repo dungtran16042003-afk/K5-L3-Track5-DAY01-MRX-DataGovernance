@@ -25,8 +25,8 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 
 ### LeHuyAnh-2A202603786 (thành viên 2)
 
-- **Phần tôi đã đóng góp** — Dựng dòng thời gian và đối chiếu mốc, chuẩn bị câu 1–3 và 6 theo báo cáo NASA, lập cột phân công cho bảng doanh thu theo kênh.
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Dựng dòng thời gian và đối chiếu mốc, viết câu 1–3 và 6, soát bằng chứng, lập cột phân vai cho bảng doanh thu theo kênh và thiết kế Thẻ 2 để chặn phát hành SM_FORCES khi phép chuẩn hóa xung lực sai.
+- **Điều tôi học được** — Khi soát dòng thời gian, tôi thấy thời điểm phát hiện dấu hiệu bất thường và thời điểm xác định được lỗi là hai mốc cần ghi riêng. Một trường dữ liệu cũng có thể mang nhãn đúng mà giá trị vẫn sai, nên tôi dùng bộ mẫu có kết quả chuẩn độc lập để kiểm lại phép chuyển đổi trước khi phát hành.
 
 ### HoangDangKien-2A202603636 (thành viên 3)
 
